@@ -1,0 +1,83 @@
+main{
+    width: 70%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    grid-template-areas : 
+    "he he"
+    "nav nav"
+    "as art"
+    "f f";
+    gap: 5px;
+}
+aside{
+    grid-area: as;
+    background-color: rgb(255, 246, 235);
+    display: grid;
+    grid-template-columns: 1fr;
+}
+header{
+    grid-area: he;
+    background-color: rgb(255, 246, 235);
+}
+article{
+    grid-area: art;
+    background-color: rgb(255, 246, 235);
+    
+    gap: 10px;
+    
+}
+nav{
+    grid-area: nav;
+    background-color: rgb(28, 75, 14);
+    
+}
+footer{
+    grid-area: f;
+    background-color: rgb(255, 246, 235);
+    text-align: center;
+}
+nav ul{
+    color: aliceblue;
+    list-style-type: none;
+}
+header h1{
+    color:  rgb(28, 75, 14);
+    padding-bottom: 0px;
+    margin-bottom: 2px;
+}
+.kep{
+    width: 300px;
+    padding: 2px;
+    border:solid gray 2px;
+}
+.artkep{
+    width: 450px;
+    margin: 40px;
+    padding: 2px;
+    border:solid gray 2px;
+    
+}
+p{
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+article div{
+    padding: 20pxS;
+    text-align: left;
+    border:solid gray 2px;
+}
+h3{
+    color:rgb(28, 75, 14);
+}
+h2{
+    background-color: antiquewhite;
+    color: rgb(28, 75, 14);
+    padding: 10px;
+}
+li{
+    word-break: normal;
+    word-wrap:normal;
+    size: 20px;
+    text-size-adjust: 10px;
+}
